@@ -1,0 +1,10 @@
+[project]
+name = "bnn-mnist"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "cocotb>=2.0.1",
+    "cocotb-test",
+    "torch",
+    "torchvision",
+]
